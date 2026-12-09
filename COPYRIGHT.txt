@@ -1,0 +1,4 @@
+Copyright (C) 2026 no-yoshimatsu.
+SPDX-License-Identifier: AGPL-3.0-only
+Independent compatibility patch created with AI assistance.
+The upstream Prompt All-in-One Neo bundle is not included in this ZIP.
