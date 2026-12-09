@@ -1,0 +1,33 @@
+{
+  "name": "sd-webui-prompt-color-picker-scroll-fix",
+  "baseline_zip": "forge-prompt-color-picker-scroll-fix-test5.zip",
+  "baseline_sha256": "0711a3da9150cc070dec8bc4fc9cdee0b8436c7e542873b2e878b795961ad1fe",
+  "change": "remove routine startup DOM badge only",
+  "diagnostic_marker_preserved": true,
+  "functions_unchanged_except": [
+    "loaded_notice"
+  ],
+  "new_timers": false,
+  "upstream_modified": false,
+  "storage_bulk_delete": false,
+  "other_extensions_bundled": false,
+  "source_metadata": {
+    "package_revision": "0.1.0-test5-repair1-no-startup-notice",
+    "runtime_build": "0.1.0-test5",
+    "status": "locally-verified/native-notice-check-pending"
+  },
+  "title": "Prompt Color Picker Scroll Fix",
+  "distribution_folder": "sd-webui-prompt-color-picker-scroll-fix",
+  "release_version": "0.1.0",
+  "package_revision": "0.1.0",
+  "source_package": {
+    "zip": "forge-prompt-color-picker-scroll-fix-test5-repair1-no-startup-notice.zip",
+    "sha256": "44d00153d6b471d9567af52a67a7433479e11170927ce8838b403e6cec2cffed",
+    "tested_build": "TEST5 Repair1"
+  },
+  "runtime_files_unchanged": [
+    "scripts/prompt_color_picker_scroll_fix.py"
+  ],
+  "acceptance_basis": "The v0.1.0 ZIP and stable installation folder were verified on Windows on 2026-12-10 in AUTOMATIC1111, Stable Diffusion WebUI Forge, Forge Neo, and EasyForgeNeo. A trial color change preserved the prompt tag list, the original color could be restored, and the page scrolled in both directions with the palette open and closed. The distributed Python script is byte-identical to the tested TEST5 Repair1 runtime.",
+  "support_scope": "See README.md for the WebUI version labels, tested operations, and limitations."
+}
