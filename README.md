@@ -15,6 +15,19 @@ scrolling caused by closed color pickers.
 
 ************************************************
 
+## 実演動画 · Video demos
+
+保存領域が満杯の状態を再現し、色を青から赤に変えたときのタグ一覧を比較します。スクロール中の処理、色見本から開く元のパレット、詳細パレットの表示も紹介します。
+
+The demo compares the tag list after a blue-to-red color change with browser storage full. It also shows scrolling work, the original picker, and the detailed picker layout.
+
+| 日本語版 | English |
+| --- | --- |
+| [![日本語のデモ動画](https://i.ytimg.com/vi/vaDK7nhIEQ0/hqdefault.jpg)](https://youtu.be/vaDK7nhIEQ0) | [![English demo video](https://i.ytimg.com/vi/tNS3bL9nf14/hqdefault.jpg)](https://youtu.be/tNS3bL9nf14) |
+| [YouTubeで実演を見る](https://youtu.be/vaDK7nhIEQ0) | [Watch the demo on YouTube](https://youtu.be/tNS3bL9nf14) |
+
+************************************************
+
 ## 動作確認環境 · Tested environments
 
 配布版 `v0.1.0` に収録した実行ファイルは、Windowsで次の4環境で動作を確認しています。
