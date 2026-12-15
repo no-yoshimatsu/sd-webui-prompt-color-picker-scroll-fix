@@ -2,6 +2,10 @@
 
 **配布版 · Release**　`v0.1.0`
 
+> 表示が不自然なときは、ブラウザーの翻訳メニューで「原文を表示」または元の言語を選んでください。
+>
+> If the text looks wrong, choose “Show original” or select the original language in your browser’s translation menu.
+
 Stable Diffusion WebUIのプロンプト編集拡張、Prompt All-in-One／Prompt All-in-One Neo向けの無料修正パッチです。
 保存領域が満杯のときに色変更後のタグ一覧が消える問題と、閉じた色選択パレットの処理でページのスクロールが重くなる問題を直します。
 
