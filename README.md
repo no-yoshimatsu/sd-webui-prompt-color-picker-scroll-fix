@@ -23,8 +23,8 @@ The demo compares the tag list after a blue-to-red color change with browser sto
 
 | 日本語版 | English |
 | --- | --- |
-| [![日本語のデモ動画](https://i.ytimg.com/vi/vaDK7nhIEQ0/hqdefault.jpg)](https://youtu.be/vaDK7nhIEQ0) | [![English demo video](https://i.ytimg.com/vi/tNS3bL9nf14/hqdefault.jpg)](https://youtu.be/tNS3bL9nf14) |
-| [YouTubeで実演を見る](https://youtu.be/vaDK7nhIEQ0) | [Watch the demo on YouTube](https://youtu.be/tNS3bL9nf14) |
+| [![日本語のデモ動画](https://i.ytimg.com/vi/vaDK7nhIEQ0/hqdefault.jpg)](https://youtu.be/vaDK7nhIEQ0) | [![English demo video](https://i.ytimg.com/vi/x1frKzqIOcA/hqdefault.jpg)](https://youtu.be/x1frKzqIOcA) |
+| [YouTubeで実演を見る](https://youtu.be/vaDK7nhIEQ0) | [Watch the demo on YouTube](https://youtu.be/x1frKzqIOcA) |
 
 ************************************************
 
