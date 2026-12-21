@@ -6,20 +6,17 @@
 >
 > If the text looks wrong, choose “Show original” or select the original language in your browser’s translation menu.
 
-Stable Diffusion WebUIのプロンプト編集拡張、Prompt All-in-One／Prompt All-in-One Neo向けの無料修正パッチです。
-保存領域が満杯のときに色変更後のタグ一覧が消える問題と、閉じた色選択パレットの処理でページのスクロールが重くなる問題を直します。
+Prompt All-in-One／Prompt All-in-One Neoを使うときに、WebUIのスクロールの引っかかりを減らす無料補助パッチです。タグの色を変えたあとに一覧が消える不具合や、Prompt All-in-One Neoで確認された色選択パレットの表示崩れも修正します。
 
-A free patch for the Prompt All-in-One and Prompt All-in-One Neo editors in Stable Diffusion WebUI.
-It fixes the tag list disappearing after a color change when browser storage is full, and slow page
-scrolling caused by closed color pickers.
+A free companion patch that reduces WebUI scroll lag when using Prompt All-in-One or Prompt All-in-One Neo. It also fixes a bug that can make the tag list disappear after a color change and addresses color picker layout issues observed in Prompt All-in-One Neo.
 
 ************************************************
 
 ## 実演動画 · Video demos
 
-保存領域が満杯の状態を再現し、色を青から赤に変えたときのタグ一覧を比較します。スクロール中の処理、色見本から開く元のパレット、詳細パレットの表示も紹介します。
+動画では、タグ一覧をスクロールする場面と、色選択パレットを閉じた状態での処理を比較します。ブラウザーの保存領域がいっぱいの状態でタグの色を変えた結果や、Neoでの色選択パレットの表示修正も紹介します。表示件数は、動画で選んだタブとタグ構成での一例です。
 
-The demo compares the tag list after a blue-to-red color change with browser storage full. It also shows scrolling work, the original picker, and the detailed picker layout.
+The demos compare tag-list scrolling and the work done for closed color pickers. They also show what happens when you change a tag’s color with browser storage full and show the Neo color picker layout fix. The counts shown are examples from the tab and tag set in the test.
 
 | 日本語版 | English |
 | --- | --- |
@@ -71,11 +68,11 @@ The patch applies to the upstream files it recognizes.
 
 ## 症状と修正内容 · Symptoms and fixes
 
-- **タグの色変更**　ブラウザーの保存領域が満杯でも、色変更後にタグ一覧の表示を保ちます。保存できなかった色履歴は、そのページを開いている間だけ使えます。  
-  **Tag colors.** The tag list stays visible after a color change when browser storage is full. Unsaved color history lasts until the page reloads.
-
 - **ページのスクロール**　閉じた色選択パレットの位置計算を省き、ホイール操作の負荷を抑えます。開いたパレットはスクロールに追従します。  
   **Page scrolling.** The patch reduces scroll lag by skipping position updates for closed pickers. Open pickers follow the page as it scrolls.
+
+- **タグの色変更**　ブラウザーの保存領域が満杯でも、色変更後にタグ一覧の表示を保ちます。保存できなかった色履歴は、そのページを開いている間だけ使えます。  
+  **Tag colors.** The tag list stays visible after a color change when browser storage is full. Unsaved color history lasts until the page reloads.
 
 - **一部のNeo版の色選択欄**　色見本がクリックしづらい問題と、彩度エリアや色入力欄の表示崩れを補正します。  
   **Color controls in specific Neo builds.** The patch restores the clickable swatch and corrects the layout of the saturation area and color inputs.
@@ -112,6 +109,14 @@ The patch applies to the upstream files it recognizes.
    Place one copy of the `sd-webui-prompt-color-picker-scroll-fix` folder directly under `extensions`. Use the folder containing `scripts` directly.
 4. WebUIを起動してブラウザーで `Ctrl+F5` を押します。試験用タグの色を変えても一覧が残ることを確認し、色を元に戻します。パレットの開閉それぞれで、画面をホイールで上下にスクロールできることも確認します。  
    Start the WebUI and press `Ctrl+F5` in the browser. Change a test tag’s color, check that the tag list stays visible, and restore the original color. Use the mouse wheel to scroll the page with the picker both open and closed.
+
+### Forge Neoの拡張一覧から導入 · Install from the Forge Neo extension index
+
+Prompt All-in-One Neoを先に導入してください。このパッチをZIPで入れている場合は、Forge Neoを終了し、既存の `sd-webui-prompt-color-picker-scroll-fix` フォルダーを `extensions` の外へ移してから起動します。Forge Neoで **Extensions → Available** を開き、**Load from Index** を押します。**🟢 Prompt Color Picker Scroll Fix** の行で **Install** を押し、Forge Neoを再起動してブラウザーで `Ctrl+F5` を押します。
+
+Install Prompt All-in-One Neo first. If you installed this patch from the ZIP, shut down Forge Neo, move the existing `sd-webui-prompt-color-picker-scroll-fix` folder outside `extensions`, and start Forge Neo again. Open **Extensions → Available** and click **Load from Index**. Click **Install** next to **🟢 Prompt Color Picker Scroll Fix**, restart Forge Neo, and press `Ctrl+F5` in your browser.
+
+[Forge Neo拡張一覧 · Forge Neo Extensions Index](https://github.com/eduardoabreu81/forge-neo-extensions)
 
 ************************************************
 
@@ -162,9 +167,9 @@ configurations and installation steps. If you encounter display issues after ins
 
 ## 開発を支援する · Support development
 
-**Prompt Color Picker Scroll Fix** は単体で無料配布しています。
+**Prompt Color Picker Scroll Fix** は無料で配布しています。
 役に立ったら、[Ko-fi](https://ko-fi.com/noyoshimatsu)でこのツールの開発を応援していただけるとうれしいです。
 支援は任意です。
 
-**Prompt Color Picker Scroll Fix** is available as a free standalone download. If you find it
+**Prompt Color Picker Scroll Fix** is available as a free download. If you find it
 useful, you’re welcome to support its development on [Ko-fi](https://ko-fi.com/noyoshimatsu). Contributions are optional.
