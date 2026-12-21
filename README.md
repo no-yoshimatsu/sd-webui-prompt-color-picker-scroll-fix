@@ -6,9 +6,9 @@
 >
 > If the text looks wrong, choose “Show original” or select the original language in your browser’s translation menu.
 
-Prompt All-in-One／Prompt All-in-One Neoを使うときに、WebUIのスクロールの引っかかりを減らす無料補助パッチです。タグの色を変えたあとに一覧が消える不具合や、Prompt All-in-One Neoで確認された色選択パレットの表示崩れも修正します。
+Prompt All-in-One／Prompt All-in-One Neo使用時のWebUIのスクロールを軽くする無料の補助パッチです。色の情報を保存できず、タグの色を変えた直後にタグ一覧が消える不具合も修正します。また、Neo環境で確認された、色見本を押してもカラーピッカーが開かない問題と、詳細パレットの表示が崩れる問題も修正します。
 
-A free companion patch that reduces WebUI scroll lag when using Prompt All-in-One or Prompt All-in-One Neo. It also fixes a bug that can make the tag list disappear after a color change and addresses color picker layout issues observed in Prompt All-in-One Neo.
+A free companion patch that reduces WebUI scroll lag when using Prompt All-in-One or Prompt All-in-One Neo. It also prevents the tag list from disappearing after a color change when browser storage is full. It fixes two issues observed in Neo: the color picker fails to open when you click a color swatch, and the detailed palette displays incorrectly.
 
 ************************************************
 
