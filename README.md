@@ -74,8 +74,8 @@ The patch applies to the upstream files it recognizes.
 - **タグの色変更**　ブラウザーの保存領域が満杯でも、色変更後にタグ一覧の表示を保ちます。保存できなかった色履歴は、そのページを開いている間だけ使えます。  
   **Tag colors.** The tag list stays visible after a color change when browser storage is full. Unsaved color history lasts until the page reloads.
 
-- **一部のNeo版の色選択欄**　色見本がクリックしづらい問題と、彩度エリアや色入力欄の表示崩れを補正します。  
-  **Color controls in specific Neo builds.** The patch restores the clickable swatch and corrects the layout of the saturation area and color inputs.
+- **Prompt All-in-One Neoで確認した色選択パレットの不具合**　色見本を押してもパレットが開かない問題と、彩度エリアや色入力欄の表示崩れを修正します。  
+  **Color picker issues observed in Prompt All-in-One Neo.** The patch fixes the picker failing to open when you click a color swatch and corrects the layout of the saturation area and color inputs.
 
 ************************************************
 
