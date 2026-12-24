@@ -66,6 +66,12 @@ The patch applies to the upstream files it recognizes.
 
 ************************************************
 
+### Forge Neo 2.34での追加確認 · Additional Forge Neo 2.34 testing
+
+Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、配布版 `v0.1.0` の動作を確認しました。いずれも Prompt All-in-One Neo（コミット `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`）を併用しています。
+
+The existing `v0.1.0` release was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34. Both setups used Prompt All-in-One Neo at commit `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`.
+
 ## 症状と修正内容 · Symptoms and fixes
 
 - **ページのスクロール**　閉じた色選択パレットの位置計算を省き、ホイール操作の負荷を抑えます。開いたパレットはスクロールに追従します。  
