@@ -1,6 +1,6 @@
 # Prompt Color Picker Scroll Fix
 
-**配布版 · Release**　`v0.1.0`
+**配布版 · Release**　`v0.1.1`
 
 > 表示が不自然なときは、ブラウザーの翻訳メニューで「原文を表示」または元の言語を選んでください。
 >
@@ -66,17 +66,13 @@ The patch applies to the upstream files it recognizes.
 
 ************************************************
 
-### Forge Neo 2.34での追加確認 · Additional Forge Neo 2.34 testing
+### Forge Neo 2.34での動作確認 · Forge Neo 2.34 testing
 
-Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、配布版 `v0.1.0` の動作を確認しました。いずれも Prompt All-in-One Neo（コミット `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`）を併用しています。
+- **v0.1.1** は、Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、Prompt All-in-One Neo `acb891a6aa8238ebf50eba60cbe50990a42380bf` と併用して確認しました。両環境で色見本からパレットを開き、色を変更・復元してもタグ一覧が残ることを確認しました。
+- **v0.1.0** は、同じ2つのWebUIでPrompt All-in-One Neo `2412df2960be2ddf01b1e97bceaeafcc9edb56b2` と併用して確認済みです。`acb891a6` で色見本が開かない場合は、v0.1.1へ更新してください。
 
-The existing `v0.1.0` release was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34. Both setups used Prompt All-in-One Neo at commit `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`.
-
-#### Prompt All-in-One Neo `acb891a6` の互換性メモ · Compatibility note for Prompt All-in-One Neo `acb891a6`
-
-WindowsのEasyForgeNeo（Forge Neo 2.34）で、Prompt All-in-One Neo `acb891a6` では色見本をクリックしてもパレットが開きませんでした。上記の動作確認済みの組み合わせは `2412df2960be2ddf01b1e97bceaeafcc9edb56b2` です。
-
-On Windows with EasyForgeNeo running Forge Neo 2.34, clicking the color swatch with Prompt All-in-One Neo `acb891a6` did not open the palette. The verified combination above uses `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`.
+- **v0.1.1** was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34, using Prompt All-in-One Neo at `acb891a6aa8238ebf50eba60cbe50990a42380bf`. On both hosts, the swatch opened the palette and the tag list stayed visible through a color change and restore.
+- **v0.1.0** was tested on both hosts with Prompt All-in-One Neo at `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`. Update to v0.1.1 if the swatch does not open the palette on `acb891a6`.
 
 ## 症状と修正内容 · Symptoms and fixes
 
@@ -113,8 +109,8 @@ On Windows with EasyForgeNeo running Forge Neo 2.34, clicking the color swatch w
 
 ## 入手・導入 · Download and install
 
-1. このリポジトリの **Releases** から `sd-webui-prompt-color-picker-scroll-fix-v0.1.0.zip` を入手し、展開します。  
-   Download `sd-webui-prompt-color-picker-scroll-fix-v0.1.0.zip` from this repository’s **Releases** and extract it.
+1. このリポジトリの **Releases** から `sd-webui-prompt-color-picker-scroll-fix-v0.1.1.zip` を入手し、展開します。  
+   Download `sd-webui-prompt-color-picker-scroll-fix-v0.1.1.zip` from this repository’s **Releases** and extract it.
 2. WebUIを完全に終了し、旧版の同じパッチを `extensions` の外へ退避します。  
    Fully stop the WebUI and move any older copy of this patch outside `extensions`.
 3. 展開した `sd-webui-prompt-color-picker-scroll-fix` フォルダーを `extensions` の直下に1つだけ置きます。`scripts` が直接入っているフォルダーを使います。  
