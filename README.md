@@ -72,6 +72,12 @@ Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、配布版
 
 The existing `v0.1.0` release was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34. Both setups used Prompt All-in-One Neo at commit `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`.
 
+#### Prompt All-in-One Neo `acb891a6` の互換性メモ · Compatibility note for Prompt All-in-One Neo `acb891a6`
+
+WindowsのEasyForgeNeo（Forge Neo 2.34）で、Prompt All-in-One Neo `acb891a6` では色見本をクリックしてもパレットが開きませんでした。上記の動作確認済みの組み合わせは `2412df2960be2ddf01b1e97bceaeafcc9edb56b2` です。
+
+On Windows with EasyForgeNeo running Forge Neo 2.34, clicking the color swatch with Prompt All-in-One Neo `acb891a6` did not open the palette. The verified combination above uses `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`.
+
 ## 症状と修正内容 · Symptoms and fixes
 
 - **ページのスクロール**　閉じた色選択パレットの位置計算を省き、ホイール操作の負荷を抑えます。開いたパレットはスクロールに追従します。  
