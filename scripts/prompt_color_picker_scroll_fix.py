@@ -42,7 +42,7 @@ _STORAGE_REPLACEMENTS = [('fitterInputColor(_n,Cn="rgba(0,0,0,0)"){let $n="fitte
 
 def apply_storage_guard(text):
     raw=text.encode("utf-8")
-    allowed=set(KNOWN_ORDINARY_BUNDLE_SHA256) | {KNOWN_BUNDLE_SHA256}
+    allowed=KNOWN_ORDINARY_BUNDLE_SHA256 | KNOWN_NEO_BUNDLE_SHA256
     if hashlib.sha256(raw).hexdigest() not in allowed:
         raise ValueError("color storage guard declined: unverified source bundle")
     for old, new in _STORAGE_REPLACEMENTS:
@@ -73,9 +73,13 @@ def transform_bundle(data):
     return (text[:match.end()] + _modifier + text[match.end():]).encode("utf-8")
 
 
-# Only this inspected pair is eligible for a CSS bridge. An upstream fix or an
-# unfamiliar build automatically stops the bridge; the scroll guard is separate.
-KNOWN_BUNDLE_SHA256 = "47235e258f6f64bf5a9c2790dcbd18b7f5fb007f1a386ddab4cd1560866afbf4"
+# These inspected Neo bundles retain the same six scope mismatches against
+# KNOWN_CSS_SHA256. No bridge is applied to an unfamiliar bundle or stylesheet.
+KNOWN_NEO_BUNDLE_SHA256 = {
+    "47235e258f6f64bf5a9c2790dcbd18b7f5fb007f1a386ddab4cd1560866afbf4",  # 2412df29, CRLF
+    "5495b37d533d3cafe756ac36abaf934a9fe74151e40ea21d3a276a86a3fcb71f",  # acb891a6, LF
+    "44853129401f242f4e0f8ea701ac05d85c02128482898411308035611f6ab6aa",  # acb891a6, CRLF
+}
 KNOWN_CSS_SHA256 = "bf86041a5375b21f63fec1bcc4a4c937a9bd40ff702be49b09e6fefa01c2e3f6"
 STYLE_SCOPE_MAP = {
     "data-v-058e5db2": "data-v-7f0cdcdf",  # Board / saturation
@@ -88,7 +92,7 @@ STYLE_SCOPE_MAP = {
 
 
 def build_style_bridge(bundle, css):
-    if (hashlib.sha256(bundle).hexdigest() != KNOWN_BUNDLE_SHA256
+    if (hashlib.sha256(bundle).hexdigest() not in KNOWN_NEO_BUNDLE_SHA256
             or hashlib.sha256(css.replace(b"\r\n", b"\n")).hexdigest() != KNOWN_CSS_SHA256):
         raise ValueError("CSS bridge declined: unverified bundle/CSS pair")
     source = css.decode("utf-8")
